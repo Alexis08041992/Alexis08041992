@@ -1,5 +1,7 @@
 # Alexis Ojeda
 
+[Read in English](https://github.com/Alexis08041992/Alexis08041992/blob/main/README.en.md)
+
 **Desarrollo de software, automatización aplicada y sistemas web en producción.**  
 Rosario, Santa Fe, Argentina · [**alexisojeda.com.ar**](https://alexisojeda.com.ar) · [**Casos y portafolio**](https://alexisojeda.com.ar/portfolio)
 
@@ -18,7 +20,7 @@ Desarrollo plataformas web, herramientas documentales *offline-first* y servicio
 
 Los repositorios de clientes e infraestructura operativa permanecen privados por confidencialidad y seguridad, pero sus entregas públicas pueden verificarse en línea:
 
-- **[Círculo Caza y Conservacionismo Rosario](https://circulodecaza.alexisojeda.com.ar/)** — Plataforma institucional en Next.js + Sanity CMS con **Mapa Cinegético interactivo** sobre los 311 departamentos del IGN, centro normativo y Portal de Socios ([ver ficha técnica](https://alexisojeda.com.ar/portfolio/circulo-plataforma-institucional)).
+- **[Círculo Caza y Conservacionismo Rosario](https://circulodecaza.alexisojeda.com.ar/)** — Plataforma institucional en Next.js + Sanity CMS con **Mapa Cinegético interactivo** sobre 311 departamentos del IGN (archivo cartográfico un 87 % más liviano), centro normativo y Portal de Socios ([ver ficha técnica](https://alexisojeda.com.ar/portfolio/circulo-plataforma-institucional)).
 - **[Mercedes Odetti — Tasaciones](https://mercedesodetti.com.ar/)** — Sistema de identidad visual registrable y sitio institucional bilingüe (ES/EN) con SEO técnico en dominio propio ([ver ficha técnica](https://alexisojeda.com.ar/portfolio/odetti-identidad-y-web)).
 - **[Fantin Campos y Propiedades](https://alexisojeda.com.ar/portfolio/fantin-identidad-visual)** — Rediseño integral de identidad corporativa, vectores maestros y manual normativo en uso comercial.
 - **[Portal Operativo y Automatización Interna](https://alexisojeda.com.ar/portfolio)** — Microservicios privados de relevamiento documental/prensa asistido por IA con revisión humana, fiscalización Excel/PDF y herramientas operativas con control de acceso por roles.
@@ -31,9 +33,9 @@ Aplicaciones 100 % funcionales en navegador, sin telemetría ni dependencias de 
 
 | Repositorio | Disciplina | Demo en vivo |
 | :--- | :--- | :--- |
-| **[`studio-pro`](https://github.com/Alexis08041992/studio-pro)** | Procesamiento documental local (PDF, anexos fotográficos A4, reducción por peso objetivo, comparación visual/texto, OCR WASM y testado irreversible bajo CSP estricta). | [Probar en alexisojeda.com.ar](https://alexisojeda.com.ar/publico/apps/01-desarrollo/gestor-de-archivos-pro/index.html) · [Ficha](https://alexisojeda.com.ar/portfolio/studio-pro) |
-| **[`divisor-gastos-pro`](https://github.com/Alexis08041992/divisor-gastos-pro)** | PWA *offline-first* mobile-first con aritmética exacta en centavos, liquidación de deudas con mínimas transferencias, QR local y exportación PDF. | [Probar en alexisojeda.com.ar](https://alexisojeda.com.ar/publico/apps/01-desarrollo/Divisor%20de%20Gastos%20Pro/index.html) |
-| **[`puente-ninja-3d`](https://github.com/Alexis08041992/puente-ninja-3d)** | Arcade 3D modular (`v1.0 → v2.0` documentado): cielo GLSL, Shinobi articulado con corte *Iaijutsu* de katana, pilares móviles y música japonesa adaptativa en `Tone.js` con tests unitarios. | [Jugar en alexisojeda.com.ar](https://alexisojeda.com.ar/publico/apps/02-juegos/Stick%20Hero%20Ninja/index.html) |
+| **[`studio-pro`](https://github.com/Alexis08041992/studio-pro)** | Procesamiento documental local (PDF, anexos fotográficos A4, reducción por peso objetivo, comparación visual/texto, OCR WASM y testado con una prueba que inspecciona el PDF descargado). | [Probar en alexisojeda.com.ar](https://alexisojeda.com.ar/publico/apps/01-desarrollo/gestor-de-archivos-pro/index.html) · [Ficha](https://alexisojeda.com.ar/portfolio/studio-pro) |
+| **[`divisor-gastos-pro`](https://github.com/Alexis08041992/divisor-gastos-pro)** | PWA *offline-first* mobile-first con aritmética exacta en centavos, liquidación en hasta N − 1 transferencias para N integrantes, QR local y exportación PDF. | [Probar en alexisojeda.com.ar](https://alexisojeda.com.ar/publico/apps/01-desarrollo/Divisor%20de%20Gastos%20Pro/index.html) |
+| **[`puente-ninja-3d`](https://github.com/Alexis08041992/puente-ninja-3d)** | Arcade 3D modular (`v1.0 → v2.1` documentado): cielo GLSL, Shinobi articulado con corte *Iaijutsu* de katana, pilares móviles y música japonesa adaptativa en `Tone.js` con tests unitarios. | [Jugar en alexisojeda.com.ar](https://alexisojeda.com.ar/publico/apps/02-juegos/Stick%20Hero%20Ninja/index.html) |
 
 ---
 
