@@ -35,7 +35,7 @@ Aplicaciones 100 % funcionales en navegador, sin telemetría ni dependencias de 
 | :--- | :--- | :--- |
 | **[`studio-pro`](https://github.com/Alexis08041992/studio-pro)** | Procesamiento documental local (PDF, anexos fotográficos A4, reducción por peso objetivo, comparación visual/texto, OCR WASM y testado con una prueba que inspecciona el PDF descargado). | [Probar en alexisojeda.com.ar](https://alexisojeda.com.ar/publico/apps/01-desarrollo/gestor-de-archivos-pro/index.html) · [Ficha](https://alexisojeda.com.ar/portfolio/studio-pro) |
 | **[`divisor-gastos-pro`](https://github.com/Alexis08041992/divisor-gastos-pro)** | PWA *offline-first* mobile-first con aritmética exacta en centavos, liquidación en hasta N − 1 transferencias para N integrantes, QR local y exportación PDF. | [Probar en alexisojeda.com.ar](https://alexisojeda.com.ar/publico/apps/01-desarrollo/Divisor%20de%20Gastos%20Pro/index.html) |
-| **[`puente-ninja-3d`](https://github.com/Alexis08041992/puente-ninja-3d)** | Arcade 3D modular (`v1.0 → v2.1` documentado): cielo GLSL, Shinobi articulado con corte *Iaijutsu* de katana, pilares móviles y música japonesa adaptativa en `Tone.js` con tests unitarios. | [Jugar en alexisojeda.com.ar](https://alexisojeda.com.ar/publico/apps/02-juegos/Stick%20Hero%20Ninja/index.html) |
+| **[`puente-ninja-3d`](https://github.com/Alexis08041992/puente-ninja-3d)** | Arcade 3D modular (`v1.0 → v3.0` documentado): cielo GLSL, Shinobi con *Iaijutsu* real y Corte Crítico *Issen*, 5 biomas texturizados, Dojo y suite japonesa generativa en `Tone.js` con tests unitarios. | [Jugar en alexisojeda.com.ar](https://alexisojeda.com.ar/publico/apps/02-juegos/Stick%20Hero%20Ninja/index.html) |
 
 ---
 
